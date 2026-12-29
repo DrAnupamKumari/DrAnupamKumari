@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Anupam Kumari. Yarn-based sensors for e-textiles and wearable health.">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef9f9"/><stop offset="1" stop-color="#bfe3e7"/></linearGradient></defs>
+<style>
+text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.p{stroke-dasharray:70 830;animation:r 5s linear infinite}
+.o{animation:u 7s ease-in infinite;opacity:0}
+@keyframes r{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+@keyframes u{0%{transform:translateY(0);opacity:0}20%{opacity:.7}100%{transform:translateY(-190px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.p,.o{animation:none}}
+</style>
+<rect width="1200" height="300" rx="18" fill="url(#b)"/>
+<g fill="none" stroke-linecap="round">
+<path d="M620 215C690 120 740 120 790 190S890 260 940 175 1050 90 1200 150" stroke="#8fc4cb" stroke-width="16"/>
+<path d="M620 215C690 120 740 120 790 190S890 260 940 175 1050 90 1200 150" stroke="#f6fcfc" stroke-width="16" stroke-dasharray="3 11"/>
+<path class="p" pathLength="900" d="M620 215C690 120 740 120 790 190S890 260 940 175 1050 90 1200 150" stroke="#1f8fa6" stroke-width="5"/>
+</g>
+<g fill="#7fc3d1"><circle class="o" cx="720" cy="270" r="7"/><circle class="o" cx="860" cy="280" r="5" style="animation-delay:2s"/><circle class="o" cx="1010" cy="272" r="8" style="animation-delay:3.6s"/><circle class="o" cx="1120" cy="280" r="5" style="animation-delay:5s"/></g>
+<text x="60" y="135" font-size="60" font-weight="700" fill="#0f5c70">Anupam Kumari</text>
+<text x="62" y="182" font-size="25" fill="#24525e">Yarn-based sensors for e-textiles</text>
+<text x="62" y="216" font-size="25" fill="#24525e">and wearable health</text>
+</svg>
